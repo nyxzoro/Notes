@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="ml" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kerala Christmas Exam Notes Hub — SSLC, +1, +2 Free Resources</title>
+  <meta name="description" content="SSLC, Plus One, Plus Two Christmas Exam Free Notes, Previous Question Papers, Official Textbooks & AI 1-Page Revision Prompts." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Noto Sans Malayalam -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Malayalam"', 'sans-serif'],
+            malayalam: ['"Noto Sans Malayalam"', '"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            pitch: '#070709',
+            crimson: {
+              DEFAULT: '#E11D48',
+              bright: '#FF2E4C',
+              dark: '#881337',
+            },
+            emerald: {
+              DEFAULT: '#10B981',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base pitch-black styling & smooth scrolling */
+    html, body {
+      background-color: #070709;
+      color: #F8FAFC;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Malayalam', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      scroll-behavior: smooth;
+    }
+
+    /* Ambient deep maroon/crimson radial glows */
+    .ambient-bg {
+      background-image:
+        radial-gradient(circle at 15% 8%, rgba(225, 29, 72, 0.18) 0%, transparent 42%),
+        radial-gradient(circle at 88% 28%, rgba(136, 19, 55, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 50% 88%, rgba(225, 29, 72, 0.10) 0%, transparent 50%);
+    }
+
+    /* Glassmorphism card surfaces */
+    .glass-card {
+      background: rgba(18, 18, 24, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+    }
+
+    .glass-card-hover {
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .glass-card-hover:hover {
+      border-color: rgba(255, 46, 76, 0.35);
+      box-shadow: 0 14px 36px -12px rgba(225, 29, 72, 0.22);
+      transform: translateY(-2px);
+    }
+
+    .glass-card-hover:active {
+      transform: scale(0.985);
+    }
+
+    /* Crimson accent glow */
+    .crimson-glow {
+      box-shadow: 0 0 24px -4px rgba(225, 29, 72, 0.55);
+    }
+
+    /* Emerald success glow */
+    .emerald-glow {
+      box-shadow: 0 0 24px -4px rgba(16, 185, 129, 0.55);
+    }
+
+    /* Hide scrollbar for horizontal pill tabs */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Subtle fade-in animation for filtered cards */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-up {
+      animation: fadeUp 0.28s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="ambient-bg min-h-screen antialiased selection:bg-crimson/40 selection:text-white">
+
+  <!-- Main Mobile-First Container -->
+  <main class="mx-auto w-full max-w-md px-4 pt-6 pb-12 space-y-6">
+
+    <!-- ==================== 1. HEADER & LIVE COUNTDOWN ==================== -->
+    <header class="text-center space-y-4">
+      <!-- Top Event Pill Badge -->
+      <div class="inline-flex items-center gap-2 rounded-full border border-crimson/30 bg-crimson/10 px-3.5 py-1.5 text-[11px] font-bold tracking-wider text-rose-300 uppercase">
+        <span class="relative flex h-2 w-2">
+          <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-crimson-bright opacity-75"></span>
+          <span class="relative inline-flex h-2 w-2 rounded-full bg-crimson-bright"></span>
+        </span>
+        KERALA BOARD • DEC 8 CHRISTMAS EXAM
+      </div>
+
+      <!-- Main Title & Malayalam Subtitle -->
+      <div class="space-y-2">
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white leading-tight">
+          SSLC / +1 / +2 <span class="bg-gradient-to-r from-rose-400 to-crimson-bright bg-clip-text text-transparent">Free Notes Hub</span>
+        </h1>
+        <p class="font-malayalam text-sm text-zinc-400 leading-relaxed px-2">
+          നോട്ട്സും Previous Papers-ഉം ഒരൊറ്റ സ്ഥലത്ത് — <span class="text-emerald font-semibold">100% Free</span>
+        </p>
+      </div>
+
+      <!-- Live Countdown Card -->
+      <section aria-label="Exam Countdown" class="glass-card rounded-2xl p-4 relative overflow-hidden">
+        <div class="absolute inset-x-0 top-0 h-[1px] bg-gradient-to-r from-transparent via-crimson/60 to-transparent"></div>
+        <div id="countdown-wrapper">
+          <div class="flex items-center justify-center gap-1.5 text-[11px] font-semibold uppercase tracking-widest text-zinc-400 mb-3">
+            <i data-lucide="clock" class="w-3.5 h-3.5 text-crimson-bright"></i>
+            <span>Starts Dec 8 • 9:30 AM IST</span>
+          </div>
+          <div class="grid grid-cols-4 gap-2">
+            <div class="rounded-xl bg-black/50 border border-white/5 py-2.5 px-1">
+              <div id="cd-days" class="text-xl font-extrabold text-white tabular-nums">00</div>
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-400 mt-0.5">Days</div>
+            </div>
+            <div class="rounded-xl bg-black/50 border border-white/5 py-2.5 px-1">
+              <div id="cd-hours" class="text-xl font-extrabold text-white tabular-nums">00</div>
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-400 mt-0.5">Hours</div>
+            </div>
+            <div class="rounded-xl bg-black/50 border border-white/5 py-2.5 px-1">
+              <div id="cd-mins" class="text-xl font-extrabold text-white tabular-nums">00</div>
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-400 mt-0.5">Mins</div>
+            </div>
+            <div class="rounded-xl bg-black/50 border border-crimson/25 py-2.5 px-1">
+              <div id="cd-secs" class="text-xl font-extrabold text-crimson-bright tabular-nums">00</div>
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-rose-300/80 mt-0.5">Secs</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Exam Message (Shown automatically once Dec 8 9:30 AM IST is reached) -->
+        <div id="exam-active-banner" class="hidden py-2">
+          <p class="text-base font-extrabold text-emerald">Exam Mode Active! All the Best 🔥</p>
+          <p class="font-malayalam text-xs text-zinc-300 mt-1">പേടിക്കാതെ എഴുതൂ — നന്നായി ചെയ്യാൻ പറ്റും!</p>
+        </div>
+      </section>
+    </header>
+
+    <!-- ==================== 2. INTERACTIVE CLASS FILTER TABS ==================== -->
+    <section aria-label="Filter by Class" class="space-y-3">
+      <div class="flex items-center justify-between px-1">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-zinc-400">Select Your Class</h2>
+        <span id="resource-count" class="text-[11px] font-semibold text-emerald">5 Free Portals</span>
+      </div>
+
+      <div id="class-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist">
+        <button type="button" data-filter="all" role="tab" aria-selected="true"
+          class="filter-tab shrink-0 rounded-full px-4 py-2 text-xs font-bold transition-all bg-crimson text-white crimson-glow">
+          All
+        </button>
+        <button type="button" data-filter="sslc" role="tab" aria-selected="false"
+          class="filter-tab shrink-0 rounded-full px-4 py-2 text-xs font-semibold transition-all bg-white/5 text-zinc-300 border border-white/10 hover:bg-white/10">
+          SSLC (10th)
+        </button>
+        <button type="button" data-filter="plus1" role="tab" aria-selected="false"
+          class="filter-tab shrink-0 rounded-full px-4 py-2 text-xs font-semibold transition-all bg-white/5 text-zinc-300 border border-white/10 hover:bg-white/10">
+          Plus One (+1)
+        </button>
+        <button type="button" data-filter="plus2" role="tab" aria-selected="false"
+          class="filter-tab shrink-0 rounded-full px-4 py-2 text-xs font-semibold transition-all bg-white/5 text-zinc-300 border border-white/10 hover:bg-white/10">
+          Plus Two (+2)
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 3. CURATED FREE RESOURCE CARDS ==================== -->
+    <section aria-label="Free Study Resources" id="resources-list" class="space-y-3">
+      <!-- Resource cards are rendered dynamically by JS for smooth filtering -->
+    </section>
+
+    <!-- ==================== 4. ONE-CLICK COPY AI REVISION PROMPT BOX ==================== -->
+    <section aria-label="AI 1-Page Revision Prompt" class="glass-card rounded-2xl p-4 sm:p-5 space-y-4 relative overflow-hidden border-crimson/25">
+      <div class="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-crimson via-rose-400 to-emerald"></div>
+
+      <!-- Prompt Box Header -->
+      <div class="flex items-start justify-between gap-3">
+        <div class="space-y-1">
+          <div class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-rose-300">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-crimson-bright"></i>
+            <span>5-Minute AI Hack</span>
+          </div>
+          <h2 class="text-lg font-extrabold text-white leading-snug">AI 1-Page Revision Prompt</h2>
+          <p class="font-malayalam text-xs text-zinc-400">
+            PDF upload ചെയ്ത് താഴെയുള്ള prompt copy ചെയ്ത് paste ചെയ്യൂ
+          </p>
+        </div>
+        <div class="rounded-xl bg-crimson/15 border border-crimson/30 p-2.5 text-crimson-bright shrink-0">
+          <i data-lucide="bot" class="w-5 h-5"></i>
+        </div>
+      </div>
+
+      <!-- 3 Selectable Prompt Tabs -->
+      <div class="grid grid-cols-3 gap-1.5 rounded-xl bg-black/50 p-1 border border-white/5" role="tablist">
+        <button type="button" data-prompt="onepage" class="prompt-tab rounded-lg py-2 px-2 text-[11px] font-bold transition-all bg-crimson text-white shadow">
+          1-Page Note
+        </button>
+        <button type="button" data-prompt="malayalam" class="prompt-tab rounded-lg py-2 px-2 text-[11px] font-semibold transition-all text-zinc-400 hover:text-white">
+          Malayalam
+        </button>
+        <button type="button" data-prompt="pyq" class="prompt-tab rounded-lg py-2 px-2 text-[11px] font-semibold transition-all text-zinc-400 hover:text-white">
+          PYQ Predictor
+        </button>
+      </div>
+
+      <!-- Prompt Preview Text Box -->
+      <div class="rounded-xl bg-black/60 border border-white/10 p-3.5">
+        <p id="prompt-display" class="font-malayalam text-xs sm:text-[13px] leading-relaxed text-zinc-200 select-all">
+          <!-- Populated by JS -->
+        </p>
+      </div>
+
+      <!-- Prominent Copy Prompt Button -->
+      <button id="copy-prompt-btn" type="button"
+        class="w-full flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-crimson to-crimson-bright py-3.5 px-4 text-sm font-bold text-white crimson-glow transition-all active:scale-[0.98]">
+        <i data-lucide="copy" class="w-4 h-4" id="copy-btn-icon"></i>
+        <span id="copy-btn-text">Copy Prompt</span>
+      </button>
+
+      <!-- Quick-Launch AI Tool Buttons -->
+      <div class="grid grid-cols-2 gap-2.5 pt-1">
+        <a href="https://notebooklm.google.com/" target="_blank" rel="noopener noreferrer"
+          class="flex items-center justify-center gap-1.5 rounded-xl bg-white/5 border border-white/10 py-2.5 px-3 text-xs font-semibold text-zinc-200 hover:bg-white/10 hover:border-white/20 transition-all active:scale-95">
+          <i data-lucide="headphones" class="w-3.5 h-3.5 text-emerald"></i>
+          <span>Open NotebookLM</span>
+          <i data-lucide="external-link" class="w-3 h-3 text-zinc-400"></i>
+        </a>
+        <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"
+          class="flex items-center justify-center gap-1.5 rounded-xl bg-white/5 border border-white/10 py-2.5 px-3 text-xs font-semibold text-zinc-200 hover:bg-white/10 hover:border-white/20 transition-all active:scale-95">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-rose-400"></i>
+          <span>Open Gemini</span>
+          <i data-lucide="external-link" class="w-3 h-3 text-zinc-400"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== 5. INTERACTIVE 3-STEP QUICK EXAM CHECKLIST ==================== -->
+    <section aria-label="3-Step Quick Exam Checklist" class="glass-card rounded-2xl overflow-hidden">
+      <!-- Collapsible Header -->
+      <button id="checklist-toggle" type="button" aria-expanded="true"
+        class="w-full flex items-center justify-between p-4 text-left hover:bg-white/[0.02] transition-colors">
+        <div class="flex items-center gap-2.5">
+          <div class="rounded-xl bg-emerald/15 border border-emerald/30 p-2 text-emerald">
+            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <h2 class="text-sm font-extrabold text-white">3-Step Smart Exam Checklist</h2>
+            <p class="text-[11px] text-zinc-400" id="checklist-progress">0 / 3 completed • Tap to track</p>
+          </div>
+        </div>
+        <i data-lucide="chevron-down" id="checklist-chevron" class="w-4 h-4 text-zinc-400 transition-transform duration-200 rotate-180"></i>
+      </button>
+
+      <!-- Checklist Body -->
+      <div id="checklist-body" class="px-4 pb-4 space-y-2.5 border-t border-white/5 pt-3">
+        <!-- Item 1 -->
+        <label class="checklist-item flex items-start gap-3 rounded-xl bg-black/40 border border-white/5 p-3 cursor-pointer hover:border-white/15 transition-all">
+          <input type="checkbox" data-check-id="step1" class="mt-0.5 h-4 w-4 rounded accent-emerald cursor-pointer shrink-0" />
+          <div class="space-y-0.5">
+            <div class="text-xs font-bold text-white flex items-center gap-1.5">
+              <span>1. Traffic Light Method</span>
+              <span class="text-[10px]">🔴🟡🟢</span>
+            </div>
+            <p class="font-malayalam text-[11px] text-zinc-400 leading-relaxed">
+              Red (അറിയാത്തത്), Yellow (സംശയം), Green (അറിയാവുന്നത്) എന്ന് mark ചെയ്ത് Red ആദ്യം തീർക്കുക.
+            </p>
+          </div>
+        </label>
+
+        <!-- Item 2 -->
+        <label class="checklist-item flex items-start gap-3 rounded-xl bg-black/40 border border-white/5 p-3 cursor-pointer hover:border-white/15 transition-all">
+          <input type="checkbox" data-check-id="step2" class="mt-0.5 h-4 w-4 rounded accent-emerald cursor-pointer shrink-0" />
+          <div class="space-y-0.5">
+            <div class="text-xs font-bold text-white flex items-center gap-1.5">
+              <span>2. Voice-Note Teach-Back</span>
+              <span class="text-[10px]">🎙️</span>
+            </div>
+            <p class="font-malayalam text-[11px] text-zinc-400 leading-relaxed">
+              പഠിച്ചത് phone voice recorder on ആക്കി കൂട്ടുകാരന് പറഞ്ഞു കൊടുക്കുന്നതുപോലെ ഉറക്കെ പറയുക.
+            </p>
+          </div>
+        </label>
+
+        <!-- Item 3 -->
+        <label class="checklist-item flex items-start gap-3 rounded-xl bg-black/40 border border-white/5 p-3 cursor-pointer hover:border-white/15 transition-all">
+          <input type="checkbox" data-check-id="step3" class="mt-0.5 h-4 w-4 rounded accent-emerald cursor-pointer shrink-0" />
+          <div class="space-y-0.5">
+            <div class="text-xs font-bold text-white flex items-center gap-1.5">
+              <span>3. Underline Exact Keywords</span>
+              <span class="text-[10px]">🖍️</span>
+            </div>
+            <p class="font-malayalam text-[11px] text-zinc-400 leading-relaxed">
+              Exam paper-ൽ നീളമുള്ള paragraph-നേക്കാൾ valuation answer-key keywords കൃത്യമായി underline ചെയ്യുക.
+            </p>
+          </div>
+        </label>
+      </div>
+    </section>
+
+    <!-- ==================== 6. SHARE & FOLLOW FOOTER ==================== -->
+    <footer class="space-y-3 pt-2">
+      <!-- Share to Class WhatsApp Group -->
+      <a id="whatsapp-share-btn" href="#" target="_blank" rel="noopener noreferrer"
+        class="w-full flex items-center justify-center gap-2 rounded-2xl bg-emerald/15 border border-emerald/35 py-3.5 px-4 text-sm font-bold text-emerald hover:bg-emerald/20 transition-all active:scale-[0.98]">
+        <i data-lucide="share-2" class="w-4 h-4"></i>
+        <span>Share to Class WhatsApp Group</span>
+      </a>
+
+      <!-- Customizable Instagram Follow Button -->
+      <!-- EDIT BELOW: Replace href="#" with your Instagram profile URL, e.g., https://instagram.com/yourhandle -->
+      <a href="#" target="_blank" rel="noopener noreferrer"
+        class="w-full flex items-center justify-center gap-2 rounded-2xl glass-card py-3.5 px-4 text-sm font-bold text-white hover:border-crimson/40 transition-all active:scale-[0.98]">
+        <i data-lucide="instagram" class="w-4 h-4 text-crimson-bright"></i>
+        <span>Follow on Instagram for Daily Facts</span>
+      </a>
+
+      <!-- Disclaimer -->
+      <p class="text-center text-[11px] leading-relaxed text-zinc-500 pt-2 px-3">
+        All links direct to official &amp; public educational portals for student convenience. No copyrighted PDFs are hosted here.
+      </p>
+    </footer>
+  </main>
+
+  <!-- Floating Toast Notification (Replaces alert()) -->
+  <div id="toast" role="status" aria-live="polite"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
+    <div class="flex items-center gap-2 rounded-full bg-emerald px-4 py-2.5 text-xs font-bold text-pitch shadow-xl emerald-glow">
+      <i data-lucide="check-circle" class="w-4 h-4"></i>
+      <span id="toast-message">Prompt Copied! Paste in NotebookLM or Gemini</span>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    (function () {
+      // 1. CURATED FREE RESOURCES DATA
+      const resources = [
+        {
+          id: 'samagra',
+          name: 'Samagra Plus (Official Govt)',
+          url: 'https://samagra.kite.kerala.gov.in/',
+          classes: ['all', 'sslc', 'plus1', 'plus2'],
+          badge: 'OFFICIAL GOVT • FREE',
+          badgeColor: 'emerald',
+          icon: 'landmark',
+          desc: 'Textbooks, chapter-wise question bank, model papers & answer hints.',
+        },
+        {
+          id: 'hsslive',
+          name: 'HSSLive',
+          url: 'https://www.hsslive.in/',
+          classes: ['all', 'plus1', 'plus2'],
+          badge: 'SCIENCE • COMMERCE • HUMANITIES',
+          badgeColor: 'crimson',
+          icon: 'book-open-text',
+          desc: 'Plus One & Plus Two chapter-wise short notes, study materials & answer keys.',
+        },
+        {
+          id: 'educationobserver',
+          name: 'Education Observer',
+          url: 'https://www.educationobserver.com/',
+          classes: ['all', 'sslc', 'plus1', 'plus2'],
+          badge: 'PREVIOUS PAPERS',
+          badgeColor: 'amber',
+          icon: 'file-text',
+          desc: 'കഴിഞ്ഞ വർഷങ്ങളിലെ Christmas Exam question papers & answer keys (SSLC, +1, +2).',
+        },
+        {
+          id: 'ncert',
+          name: 'NCERT Official Portal',
+          url: 'https://ncert.nic.in/textbook.php',
+          classes: ['all', 'plus1', 'plus2'],
+          badge: 'OFFICIAL PDF',
+          badgeColor: 'sky',
+          icon: 'library',
+          desc: 'Official Plus One & Plus Two NCERT chapter-wise textbook PDFs.',
+        },
+        {
+          id: 'notebooklm',
+          name: 'Google NotebookLM',
+          url: 'https://notebooklm.google.com/',
+          classes: ['all', 'sslc', 'plus1', 'plus2'],
+          badge: 'AI REVISION TOOL',
+          badgeColor: 'purple',
+          icon: 'sparkles',
+          desc: 'Chapter PDF upload ചെയ്ത് 10 സെക്കൻഡിൽ short notes-ഉം Audio Overview-ഉം ഉണ്ടാക്കാം.',
+        },
+      ];
+
+      // Badge color styles helper
+      function getBadgeClasses(color) {
+        const map = {
+          emerald: 'bg-emerald/15 text-emerald border-emerald/30',
+          crimson: 'bg-crimson/15 text-rose-300 border-crimson/30',
+          amber: 'bg-amber-500/15 text-amber-300 border-amber-500/30',
+          sky: 'bg-sky-500/15 text-sky-300 border-sky-500/30',
+          purple: 'bg-purple-500/15 text-purple-300 border-purple-500/30',
+        };
+        return map[color] || map.emerald;
+      }
+
+      // Render resource cards based on active class filter
+      const resourcesListEl = document.getElementById('resources-list');
+      const resourceCountEl = document.getElementById('resource-count');
+
+      function renderResources(filter) {
+        const filtered = resources.filter((item) => item.classes.includes(filter));
+        resourceCountEl.textContent = `${filtered.length} Free Portal${filtered.length === 1 ? '' : 's'}`;
+
+        resourcesListEl.innerHTML = filtered
+          .map(
+            (item, idx) => `
+          <a href="${item.url}" target="_blank" rel="noopener noreferrer"
+            style="animation-delay: ${idx * 45}ms"
+            class="animate-fade-up block glass-card glass-card-hover rounded-2xl p-4 group">
+            <div class="flex items-start gap-3.5">
+              <div class="rounded-xl bg-white/5 border border-white/10 p-2.5 text-crimson-bright group-hover:bg-crimson/15 group-hover:border-crimson/30 transition-colors shrink-0">
+                <i data-lucide="${item.icon}" class="w-5 h-5"></i>
+              </div>
+              <div class="flex-1 min-w-0 space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-block rounded-full border px-2.5 py-0.5 text-[10px] font-bold tracking-wider uppercase ${getBadgeClasses(item.badgeColor)}">
+                    ${item.badge}
+                  </span>
+                  <i data-lucide="arrow-up-right" class="w-4 h-4 text-zinc-500 group-hover:text-crimson-bright group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0"></i>
+                </div>
+                <h3 class="text-sm sm:text-base font-bold text-white group-hover:text-rose-200 transition-colors truncate">
+                  ${item.name}
+                </h3>
+                <p class="font-malayalam text-xs text-zinc-400 leading-relaxed">
+                  ${item.desc}
+                </p>
+              </div>
+            </div>
+          </a>
+        `
+          )
+          .join('');
+
+        // Re-initialize Lucide icons for newly injected DOM nodes
+        if (window.lucide) {
+          window.lucide.createIcons();
+        }
+      }
+
+      // Filter Tab Click Handlers
+      const filterTabs = document.querySelectorAll('.filter-tab');
+      filterTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const selected = tab.getAttribute('data-filter');
+          filterTabs.forEach((t) => {
+            const isActive = t === tab;
+            t.setAttribute('aria-selected', isActive ? 'true' : 'false');
+            t.className = isActive
+              ? 'filter-tab shrink-0 rounded-full px-4 py-2 text-xs font-bold transition-all bg-crimson text-white crimson-glow'
+              : 'filter-tab shrink-0 rounded-full px-4 py-2 text-xs font-semibold transition-all bg-white/5 text-zinc-300 border border-white/10 hover:bg-white/10';
+          });
+          renderResources(selected);
+        });
+      });
+
+      // Initial Render
+      renderResources('all');
+
+      // 2. LIVE EXAM COUNTDOWN (Dec 8, 2026 09:30 AM IST)
+      const targetTime = new Date('2026-12-08T09:30:00+05:30').getTime();
+      const cdDays = document.getElementById('cd-days');
+      const cdHours = document.getElementById('cd-hours');
+      const cdMins = document.getElementById('cd-mins');
+      const cdSecs = document.getElementById('cd-secs');
+      const countdownWrapper = document.getElementById('countdown-wrapper');
+      const examActiveBanner = document.getElementById('exam-active-banner');
+
+      function pad(num) {
+        return String(num).padStart(2, '0');
+      }
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = targetTime - now;
+
+        if (diff <= 0) {
+          countdownWrapper.classList.add('hidden');
+          examActiveBanner.classList.remove('hidden');
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        cdDays.textContent = pad(days);
+        cdHours.textContent = pad(hours);
+        cdMins.textContent = pad(mins);
+        cdSecs.textContent = pad(secs);
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // 3. ONE-CLICK COPY AI REVISION PROMPTS
+      const prompts = {
+        onepage:
+          'Create a crisp 1-page exam revision sheet from this chapter PDF for Kerala Board Christmas Exam. Include key definitions, important formulas, highlighted textbook points, and top 10 most expected exam questions with concise keyword-rich answers.',
+        malayalam:
+          'ഈ chapter PDF-ൽ നിന്ന് Kerala Board Christmas Exam-ന് ഏറ്റവും പ്രധാനപ്പെട്ട points, definitions, formulas എന്നിവ ഉൾപ്പെടുത്തി ഒരു 1-page Malayalam + English short note തയ്യാറാക്കുക. കൂടെ പരീക്ഷയ്ക്ക് വരാൻ സാധ്യതയുള്ള 10 പ്രധാന ചോദ്യങ്ങളും short answers-ഉം നൽകുക.',
+        pyq:
+          'Analyze this chapter PDF and list the highest-weightage topics, repeated board exam question patterns, and exact answer-key keywords I must underline in the exam hall to score full marks.',
+      };
+
+      let activePromptKey = 'onepage';
+      const promptDisplay = document.getElementById('prompt-display');
+      const promptTabs = document.querySelectorAll('.prompt-tab');
+      const copyBtn = document.getElementById('copy-prompt-btn');
+      const copyBtnText = document.getElementById('copy-btn-text');
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+
+      function setActivePrompt(key) {
+        activePromptKey = key;
+        promptDisplay.textContent = prompts[key];
+        promptTabs.forEach((btn) => {
+          const isActive = btn.getAttribute('data-prompt') === key;
+          btn.className = isActive
+            ? 'prompt-tab rounded-lg py-2 px-2 text-[11px] font-bold transition-all bg-crimson text-white shadow'
+            : 'prompt-tab rounded-lg py-2 px-2 text-[11px] font-semibold transition-all text-zinc-400 hover:text-white';
+        });
+      }
+
+      promptTabs.forEach((btn) => {
+        btn.addEventListener('click', () => setActivePrompt(btn.getAttribute('data-prompt')));
+      });
+      setActivePrompt('onepage');
+
+      // Show floating toast notification
+      function showToast(message) {
+        document.getElementById('toast-message').textContent = message;
+        toastEl.classList.remove('opacity-0', 'translate-y-4');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+          toastEl.classList.add('opacity-0', 'translate-y-4');
+        }, 2500);
+      }
+
+      // Copy text using execCommand fallback (safe inside iframes)
+      function copyTextToClipboard(text) {
+        try {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.setAttribute('readonly', '');
+          textarea.style.position = 'fixed';
+          textarea.style.opacity = '0';
+          document.body.appendChild(textarea);
+          textarea.select();
+          textarea.setSelectionRange(0, 99999);
+          const success = document.execCommand('copy');
+          document.body.removeChild(textarea);
+          if (success) return true;
+        } catch (err) {
+          // Fallback below
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).catch(() => {});
+          return true;
+        }
+        return false;
+      }
+
+      copyBtn.addEventListener('click', () => {
+        copyTextToClipboard(prompts[activePromptKey]);
+
+        // Visual feedback on button
+        copyBtn.classList.remove('from-crimson', 'to-crimson-bright', 'crimson-glow');
+        copyBtn.classList.add('bg-emerald', 'emerald-glow');
+        copyBtnText.textContent = 'Copied! ✓';
+        showToast('Prompt Copied! Paste in NotebookLM or Gemini');
+
+        setTimeout(() => {
+          copyBtn.classList.remove('bg-emerald', 'emerald-glow');
+          copyBtn.classList.add('from-crimson', 'to-crimson-bright', 'crimson-glow');
+          copyBtnText.textContent = 'Copy Prompt';
+        }, 2000);
+      });
+
+      // 4. INTERACTIVE 3-STEP CHECKLIST (Saved in localStorage)
+      const STORAGE_KEY = 'kerala_xmas_exam_checklist_v1';
+      const checkboxes = document.querySelectorAll('input[data-check-id]');
+      const progressText = document.getElementById('checklist-progress');
+      const checklistToggle = document.getElementById('checklist-toggle');
+      const checklistBody = document.getElementById('checklist-body');
+      const checklistChevron = document.getElementById('checklist-chevron');
+
+      function loadChecklistState() {
+        try {
+          const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+          checkboxes.forEach((cb) => {
+            const id = cb.getAttribute('data-check-id');
+            if (saved[id]) cb.checked = true;
+          });
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+        updateChecklistProgress();
+      }
+
+      function saveChecklistState() {
+        const state = {};
+        checkboxes.forEach((cb) => {
+          state[cb.getAttribute('data-check-id')] = cb.checked;
+        });
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+        updateChecklistProgress();
+      }
+
+      function updateChecklistProgress() {
+        const total = checkboxes.length;
+        const done = Array.from(checkboxes).filter((cb) => cb.checked).length;
+        progressText.textContent =
+          done === total
+            ? '3 / 3 completed — Ready for Exam! 🔥'
+            : `${done} / ${total} completed • Tap to track`;
+      }
+
+      checkboxes.forEach((cb) => cb.addEventListener('change', saveChecklistState));
+      loadChecklistState();
+
+      // Collapsible toggle
+      checklistToggle.addEventListener('click', () => {
+        const isOpen = checklistToggle.getAttribute('aria-expanded') === 'true';
+        checklistToggle.setAttribute('aria-expanded', String(!isOpen));
+        checklistBody.classList.toggle('hidden', isOpen);
+        checklistChevron.classList.toggle('rotate-180', !isOpen);
+      });
+
+      // 5. WHATSAPP SHARE LINK SETUP
+      const waBtn = document.getElementById('whatsapp-share-btn');
+      const currentUrl = window.location.href;
+      const shareText = `📚 Kerala SSLC / +1 / +2 Christmas Exam Free Notes & Previous Papers Hub!\n\nSamagra Plus, HSSLive, Education Observer, NCERT & AI 1-Page Revision Prompt എല്ലാം ഒരൊറ്റ സ്ഥലത്ത് (100% Free):\n👉 ${currentUrl}`;
+      waBtn.href = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
+
+      // Initialize Lucide icons on page load
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    })();
+  </script>
+</body>
+</html>
